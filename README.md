@@ -11,7 +11,7 @@
 </div>
 
 <div align="center">
-  <a href="https://my-cv-hxcy.onrender.com/" title="Portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://parsaprf.github.io/" title="Portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/amir-parsa-fatholahi" title="LinkedIn"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:parsa.fatholahi@gmail.com" title="Email"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/ParsaPRF?tab=followers" title="Followers"><img alt="Followers" src="https://img.shields.io/github/followers/ParsaPRF?style=for-the-badge&logo=github&label=Followers&color=8A2BE2" /></a>
@@ -93,7 +93,7 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| 📄 **[My CV](https://github.com/ParsaPRF/my_cv)** | Admin-driven resume site that is **live in production**: dark mode, PDF export with full RTL/bidi support, SEO tags — deployable from `render.yaml` | `Django 5.2` `Bootstrap` `ReportLab` `arabic-reshaper` `gunicorn` `Render` |
+| 📄 **[My CV](https://github.com/ParsaPRF/my_cv)** | Admin-driven bilingual resume site, **live on GitHub Pages**: dark mode, PDF export with full RTL/bidi support, SEO tags — static build of the Django app | `Django 5.2` `Bootstrap` `ReportLab` `arabic-reshaper` `GitHub Pages` |
 | 📊 **[Project Manager](https://github.com/ParsaPRF/project_manager)** | Project management dashboard with Chart.js visualisations, dark/light theme, CSV export and a glass-morphism UI | `Django 4.2` `Tailwind CSS` `Chart.js` `SQLite` |
 | ✈️ **[Travelo](https://github.com/ParsaPRF/travelo)** | Travel blog with authentication, one-time-code verification, rich-text posts and comments | `Django 5.2` `Summernote` `django-taggit` `SQLite` |
 
@@ -136,7 +136,7 @@
   <p>I am open to internships, junior full-stack roles and interesting Django / Python collaborations.</p>
   <a href="mailto:parsa.fatholahi@gmail.com"><img alt="Email" src="https://img.shields.io/badge/parsa.fatholahi@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/amir-parsa-fatholahi"><img alt="LinkedIn" src="https://img.shields.io/badge/amir--parsa--fatholahi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://my-cv-hxcy.onrender.com/"><img alt="Portfolio" src="https://img.shields.io/badge/my--cv--hxcy.onrender.com-101010?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://parsaprf.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/parsaprf.github.io-101010?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 </div>
 
 <div align="center">
