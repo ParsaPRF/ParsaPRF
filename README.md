@@ -120,12 +120,12 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ParsaPRF&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" alt="GitHub stats" src="assets/stats.svg" />
   <img height="170" alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParsaPRF&theme=tokyonight" />
   <br />
   <img height="170" alt="Streak" src="https://streak-stats.demolab.com?user=ParsaPRF&theme=tokyonight&hide_border=true" />
   <br />
-  <img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=ParsaPRF&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
+  <img width="100%" alt="Contribution activity" src="assets/activity.svg" />
 </div>
 
 ---
